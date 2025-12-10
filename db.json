@@ -1,0 +1,6 @@
+{
+  "movies": [
+    { "id": 1, "title": "Inception", "genre": "Sci-Fi", "year": 2010 },
+    { "id": 2, "title": "Interstellar", "genre": "Sci-Fi", "year": 2014 }
+  ]
+}

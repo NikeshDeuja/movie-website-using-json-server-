@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Movie Collection Manager</h1>
+
+    <div class="form-container">
+        <h2>Add New Movie</h2>
+        <form id="add-movie-form">
+            <input type="text" id="title" placeholder="Title" required>
+            <input type="text" id="genre" placeholder="Genre" required>
+            <input type="number" id="year" placeholder="Release Year" required>
+            <button type="submit">Add Movie</button>
+        </form>
+    </div>
+
+    <h2>Movie List</h2>
+    <input type="text" id="search-input" placeholder="Search movies by title or genre">
+
+    <div id="movie-list"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
